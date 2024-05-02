@@ -21,6 +21,8 @@ In an increasingly interconnected world, businesses are expanding their reach be
 
 **Seamless Integration:** Many [Indian Payment Gateway](https://en.wikipedia.org/wiki/Payment_gateway) offer seamless integration with popular e-commerce platforms and content management systems, streamlining the setup process and enabling businesses to quickly start accepting international payments without extensive development effort.
 
+![](https://images.app.goo.gl/GnmpQMakAYh9DhQ69)
+
 **Can We Use Pay10 for International Transactions?**
 
 Pay10, a prominent Indian payment gateway service provider, stands out for its hassle-free payment processing and extensive payment mode support. While Pay10 primarily focuses on domestic transactions, it may not be the optimal choice for businesses seeking to facilitate international payments due to its limited currency support and regulatory constraints. However, businesses can explore alternative payment gateways mentioned above for robust solutions tailored to their international transaction needs.
