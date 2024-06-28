@@ -2,7 +2,7 @@ Telecommunications is one of the most regulated industries worldwide, given its 
 
 **Understanding Telecom Compliance**
 
-[telecom compliance](https://secgen.com/articles/RISKS_IN_TELECOM_SUPPLY_CHAIN_SECURITY)refers to the adherence to various laws, regulations, and guidelines governing the telecommunications industry. These regulations are designed to ensure fair competition, protect consumer rights, maintain the integrity of communication networks, and safeguard national security.
+[Telecom compliance](https://secgen.com/articles/RISKS_IN_TELECOM_SUPPLY_CHAIN_SECURITY) refers to the adherence to various laws, regulations, and guidelines governing the telecommunications industry. These regulations are designed to ensure fair competition, protect consumer rights, maintain the integrity of communication networks, and safeguard national security.
 
 **Key Areas of Telecom Compliance**
 
