@@ -72,7 +72,8 @@ Control Message Volume: Set rate limits to control the volume of messages and co
 
 **Hide Internal IPs:** Employ NAT to mask internal IP addresses, making it more difficult for attackers to directly access your SMPP servers.
 
-Regularly Update Firewall Rules
+**Regularly Update Firewall Rules**
+
 **Patch Vulnerabilities:** Keep your firewall software and firmware updated to protect against known vulnerabilities and exploits.
 
 **Implementing Access Control Lists (ACLs)**
